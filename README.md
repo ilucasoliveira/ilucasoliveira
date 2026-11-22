@@ -46,6 +46,39 @@
 
 ## 🚀 Featured projects
 
+<h3>🐍 BeyondPy: my main project</h3>
+
+A site to **learn Python by doing, then go beyond it**: short lessons, exercises graded right in the browser and spaced review, from the first `print` to SQL, FastAPI, Docker, Git, Django, Celery and the Claude API. Live, bilingual (PT/EN) and built solo.
+
+<a href="https://github.com/ilucasoliveira/beyondpy-showcase">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/beyondpy-showcase/main/images/home-light.png">
+    <img width="100%" alt="BeyondPy home page: where you left off, the next lesson and your subjects" src="https://raw.githubusercontent.com/ilucasoliveira/beyondpy-showcase/main/images/home-dark.png">
+  </picture>
+</a>
+
+<img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+<img alt="WebAssembly: Pyodide and PGlite" src="https://img.shields.io/badge/Pyodide%20%2B%20PGlite-654FF0?style=flat-square&logo=webassembly&logoColor=white" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+<img alt="About 7,000 tests" src="https://img.shields.io/badge/tests-~7000-8fc48f?style=flat-square&logo=pytest&logoColor=white" />
+
+<a href="https://beyondpy.com"><img alt="Live site" src="https://img.shields.io/badge/%E2%96%B6%20Live-beyondpy.com-c9a84c?style=for-the-badge" /></a>
+<a href="https://github.com/ilucasoliveira/beyondpy-showcase"><img alt="See how it is built" src="https://img.shields.io/badge/%F0%9F%93%82%20Showcase-how%20it%20is%20built-7a6128?style=for-the-badge" /></a>
+
+<details>
+<summary><b>✨ Highlights</b></summary>
+
+- **81 modules, 504 lessons, 1,033 graded exercises** and 1,601 spaced-review cards
+- Real Python (Pyodide) and PostgreSQL (PGlite) run in the browser; Docker, Git and Redis are simulated in pure Python
+- Every exercise ships with **mutants**, typical wrong answers that CI proves the tests reject (2,814 in all)
+- Parity checks compare each simulator with the real tool; CI picks only the tests a push can affect
+- Accessibility (WCAG 2.2 AA), no rankings or timers, and a mascot that helps you pick up where you left off
+- The source is private; the [showcase](https://github.com/ilucasoliveira/beyondpy-showcase) has screenshots, architecture and code samples
+
+</details>
+
 <table>
 <tr>
 <td width="50%" valign="top">

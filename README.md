@@ -21,6 +21,7 @@
 - 📍 Based in **Barbacena, MG, Brazil** · 🎓 Computer Science student at **UNA** · 🌎 **open to remote work**.
 - 🔐 I like the parts that are easy to get wrong: **authentication**, **caching**, **data integrity** and **CI that blocks bad deploys**.
 - 📝 My project READMEs explain *why* things are built the way they are, trade-offs included.
+- 🤖 I work with **AI as a tool, with review**: Claude Code is part of my daily workflow, and BeyondPy has a whole subject on building with the **Claude API**.
 - 📊 Before code, I spent almost 5 years working remotely in **data quality**, where consistent data was the whole job.
 
 ---
@@ -37,6 +38,9 @@
 
 **Infrastructure and delivery**<br/>
 <img alt="Docker, GitHub Actions, Vercel, Supabase and Git" src="https://skillicons.dev/icons?i=docker,githubactions,vercel,supabase,git&theme=dark" />
+
+**AI**<br/>
+<img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" /> <img alt="Claude API (Anthropic SDK)" src="https://img.shields.io/badge/Claude%20API-191919?style=for-the-badge&logo=anthropic&logoColor=white" />
 
 <sub>Also in the projects below: SQLAlchemy 2.0 · Pydantic v2 · Alembic · httpx · JWT · OAuth2 · Poetry · pytest · Vitest · Playwright · axe-core · Ruff · Render</sub>
 

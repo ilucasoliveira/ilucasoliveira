@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=32&center=true&vCenter=true&width=600&height=70&duration=3500&pause=800&color=3FB950&lines=Hi%2C+I'm+Lucas+%F0%9F%91%8B;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis" alt="Hi, I'm Lucas. FastAPI, PostgreSQL, Redis." />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=32&center=true&vCenter=true&width=600&height=70&duration=3500&pause=800&color=3FB950&lines=Hi%2C+I%27m+Lucas+%F0%9F%91%8B;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis" alt="Hi, I'm Lucas. FastAPI, PostgreSQL, Redis." />
 </h1>
 
 <h3 align="center">Python Back-end Developer</h3>

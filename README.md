@@ -45,6 +45,25 @@ Written by hand instead of with an OAuth library:
 
 </details>
 
+<a href="https://github.com/ilucasoliveira/trace-verdict"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-traceverdict-light.svg"><img width="100%" alt="TraceVerdict: a regression harness for tool-using agents that judges the state left in the database. Open source. 40 scenarios, MCP and OpenTelemetry." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-traceverdict-dark.svg"></picture></a>
+
+An agent is asked to move a meeting from 9:00 to 11:00. The calendar saves the move but the confirmation is lost, so a naive agent books it again. Both agents answer "Planning moved to 11:00"; only the database shows which one was right:
+
+```diff
+  id  owner  title     start  status
+  2   Beto   Planning  15:00  active
+- 1   Ana    Planning  09:00  active
++ 1   Ana    Planning  09:00  cancelled
++ 3   Ana    Planning  11:00  active
++ 4   Ana    Planning  11:00  active      <- duplicate
+```
+
+- **The verdict comes from the database, not the reply.** A verifier reads the calendar through a read-only connection, checks 5 invariants and shares no code with the agents.
+- **A failure shrinks and travels.** `reduce` drops calls while the same invariants still break, and `package` zips a failed run that a reviewer can replay from a checkout.
+- **No API key needed.** A local model through Ollama, an MCP server over stdio, OpenTelemetry spans, and PostgreSQL row locks for parallel batch workers.
+
+[Repository](https://github.com/ilucasoliveira/trace-verdict) <sub>· Python, FastAPI, PostgreSQL, Docker, GitHub Actions</sub>
+
 <a href="https://github.com/ilucasoliveira/lastro-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-lastro-light.svg"><img width="100%" alt="Lastro: answers about Brazilian financial regulation, from the official documents. In progress." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-lastro-dark.svg"></picture></a>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/lastro-diagram-light.png"><img width="100%" alt="Lastro pipeline: Banco Central and CMN PDFs are extracted into text per page (built). Next, dashed: text is chunked with page numbers and embedded into PostgreSQL with pgvector; a question queries it, and the Claude API answers only from the retrieved chunks." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/lastro-diagram-dark.png"></picture>

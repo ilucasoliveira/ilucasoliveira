@@ -1,20 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/header-light.svg">
-  <img width="100%" alt="Lucas de Oliveira Pimentel, Python back-end developer. BeyondPy, built solo: 561 lessons, 1,148 graded exercises, 4,000+ mutants the tests must reject, 16,000+ automated tests." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/header-dark.svg">
-</picture>
+<div align="right"><a name="top"></a>
+<img src="https://komarev.com/ghpvc/?username=ilucasoliveira&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</div>
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=32&center=true&vCenter=true&width=600&height=70&duration=3500&pause=800&color=3FB950&lines=Hi%2C+I'm+Lucas+%F0%9F%91%8B;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis" alt="Hi, I'm Lucas. FastAPI, PostgreSQL, Redis." />
+</h1>
+
+<h3 align="center">Python Back-end Developer</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,docker,react" alt="Python, FastAPI, PostgreSQL, Redis, Docker, React" />
+</p>
+
+<img align="right" width="400" alt="Animated illustration of Lucas typing on a laptop covered in stickers: Python, Docker, React, Linux and GitHub." src="assets/lucas-loop.webp" />
+
+- 🔭 **Currently building:** [TraceVerdict](https://github.com/ilucasoliveira/trace-verdict) and [Lastro](https://github.com/ilucasoliveira/lastro-api), a RAG over Brazilian financial regulation
+- 🌱 **Studying:** Computer Science at UNA and Full Stack Python at EBAC
+- 📫 **Reach me:** [ilucasoliveira.dev](https://ilucasoliveira.dev) or [LinkedIn](https://www.linkedin.com/in/ilucasoliveira)
+- 📄 **Résumé:** [PDF](https://ilucasoliveira.dev/cv-lucas-de-oliveira-en.pdf)
 
 I spent almost 5 years in data quality, where consistent data was the whole job. Now I build the systems that keep it consistent: FastAPI, PostgreSQL and Redis on the back end, React on the front. Below are my projects, each with how it's built and the decisions I'd defend in an interview.
 
-<sub>Computer Science at UNA · [ilucasoliveira.dev](https://ilucasoliveira.dev) · [LinkedIn](https://www.linkedin.com/in/ilucasoliveira) · [Résumé (PDF)](https://ilucasoliveira.dev/cv-lucas-de-oliveira-en.pdf)</sub>
+<br clear="right"/>
 
-### What I work with
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/stack-light.svg">
-  <img width="100%" alt="Back end: Python in every project, FastAPI in 8 APIs, SQLAlchemy 2.0 with Alembic, Pydantic v2. Data: PostgreSQL, Redis, Supabase, Celery. Testing: pytest, Vitest, Playwright with axe-core. Front end: React, TypeScript, Vite, Tailwind CSS. Delivery: Docker, GitHub Actions, Render, Vercel. AI: Claude Code daily, with review, and the Claude API, which I teach in BeyondPy." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/stack-dark.svg">
-</picture>
-
-### Projects
+<hr/>
+<h2 align="center">🚀 Projects</h2>
 
 <a href="https://beyondpy.com"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-beyondpy-light.svg"><img width="100%" alt="BeyondPy: learn Python by doing, then go beyond it. Built solo. Live. 90 modules, 1,148 exercises, 4,000+ mutants, 16,000 tests." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-beyondpy-dark.svg"></picture></a>
 
@@ -70,19 +80,61 @@ An agent is asked to move a meeting from 9:00 to 11:00. The calendar saves the m
 
 <sub>Solid is built; dashed is next. RAG built step by step without a framework, so every stage can be tested on its own.</sub> · [Repository](https://github.com/ilucasoliveira/lastro-api)
 
-#### Also built
+<h3 align="center">Also built</h3>
 
-<p>
-<a href="https://my-own-bookshelf.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-my-own-bookshelf-light.svg"><img width="32%" alt="My Own BookShelf: full-stack digital library with a visitor mode the API enforces. Live." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-my-own-bookshelf-dark.svg"></picture></a>
-<a href="https://github.com/ilucasoliveira/portfolio-tracker-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-portfolio-tracker-light.svg"><img width="32%" alt="Portfolio Tracker: positions and profit or loss from transaction history, with B3 quotes." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-portfolio-tracker-dark.svg"></picture></a>
-<a href="https://github.com/ilucasoliveira/pokedex-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-pokedex-api-light.svg"><img width="32%" alt="Pokédex API: EBAC final project with JWT, Redis cache, 100+ tests and the Rota151 web app. Live." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-pokedex-api-dark.svg"></picture></a>
+| Project | Details |
+|:-:|:--|
+| <a href="https://my-own-bookshelf.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-my-own-bookshelf-light.svg"><img width="300" alt="My Own BookShelf: full-stack digital library with a visitor mode the API enforces. Live." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-my-own-bookshelf-dark.svg"></picture></a> | ✧ Full-stack digital library<br>✧ Visitor mode enforced by the API, not the front end<br><br>[App](https://my-own-bookshelf.vercel.app) · [API](https://github.com/ilucasoliveira/personal-library-api) · [Front end](https://github.com/ilucasoliveira/personal-library-frontend) |
+| <a href="https://github.com/ilucasoliveira/portfolio-tracker-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-portfolio-tracker-light.svg"><img width="300" alt="Portfolio Tracker: positions and profit or loss from transaction history, with B3 quotes." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-portfolio-tracker-dark.svg"></picture></a> | ✧ Positions and profit or loss from transaction history<br>✧ B3 quotes<br><br>[Repository](https://github.com/ilucasoliveira/portfolio-tracker-api) |
+| <a href="https://github.com/ilucasoliveira/pokedex-api"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-pokedex-api-light.svg"><img width="300" alt="Pokédex API: EBAC final project with JWT, Redis cache, 100+ tests and the Rota151 web app. Live." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/project-pokedex-api-dark.svg"></picture></a> | ✧ EBAC final project: JWT, Redis cache, 100+ tests<br>✧ Rota151 web app on top of it<br><br>[Live docs](https://pokedex-api-cb8d.onrender.com/docs) · [Web app](https://rota151-9ykf.onrender.com) · [Repository](https://github.com/ilucasoliveira/pokedex-api) |
+
+<sub>Also: [Movies API](https://github.com/ilucasoliveira/movies-api) · [Daily Python Exercises](https://github.com/ilucasoliveira/daily-python-exercises). The APIs run on Render's free tier, so the first request after some idle time can take up to a minute.</sub>
+
+<hr/>
+<h2 align="center">📞 Connect with me</h2>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ilucasoliveira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://ilucasoliveira.dev"><img src="https://img.shields.io/badge/ilucasoliveira.dev-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" /></a>
+  <a href="https://ilucasoliveira.dev/cv-lucas-de-oliveira-en.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-3FB950?style=for-the-badge" alt="Résumé (PDF)" /></a>
 </p>
 
-<sub>BookShelf: [app](https://my-own-bookshelf.vercel.app) · [API](https://github.com/ilucasoliveira/personal-library-api) · [front end](https://github.com/ilucasoliveira/personal-library-frontend) · Pokédex: [live docs](https://pokedex-api-cb8d.onrender.com/docs) · [web app](https://rota151-9ykf.onrender.com) · Also: [Movies API](https://github.com/ilucasoliveira/movies-api) · [Daily Python Exercises](https://github.com/ilucasoliveira/daily-python-exercises). The APIs run on Render's free tier, so the first request after some idle time can take up to a minute.</sub>
+<hr/>
+<h2 align="center">🧰 Languages, frameworks and tools</h2>
 
-### Before code
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,supabase,docker,githubactions,linux&perline=8" alt="Back end and delivery: Python, FastAPI, PostgreSQL, Redis, Supabase, Docker, GitHub Actions, Linux" />
+  <br/><br/>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,vite,tailwind,html,css,vercel&perline=8" alt="Front end: React, TypeScript, JavaScript, Vite, Tailwind CSS, HTML, CSS, Vercel" />
+</p>
+
+<p align="center"><sub>Also: SQLAlchemy 2.0 with Alembic · Pydantic v2 · Celery · pytest · Vitest · Playwright with axe-core · Render · Claude Code and the Claude API</sub></p>
+
+<hr/>
+<h2 align="center">⚡ Stats</h2>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/streak-light.svg"><img alt="Contribution streak" src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/streak-dark.svg"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/languages-light.svg"><img alt="Most used languages" src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/languages-dark.svg"></picture>
+  <br/><br/>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/activity-light.svg"><img width="100%" alt="Contributions in the last 31 days" src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/profile-stats/activity-dark.svg"></picture>
+</p>
+
+<p align="center"><sub>Updated daily by a GitHub Action in this repository.</sub></p>
+
+<hr/>
+<h2 align="center">💼 Before code</h2>
+
 
 **Data Quality Assistant**, Neogrid (formerly Lett Digital) · remote · Oct 2021 – Jun 2026. About 1,000 SKUs a day across the Nestlé, Ambev and PepsiCo catalogs. When about 200 Nestlé SKUs were wrongly left unmonitored, I coordinated the client, Delivery and Customer Success until it was fixed the same day. That's where the habit in the table above comes from.
 
 **Education:** B.Sc. in Computer Science, UNA (expected Dec 2027) · Full Stack Python, EBAC (May – Dec 2026, in progress)
 
+
+<br/>
+
+<h4 align="center">Made with ❤️ by Lucas</h4>
+
+<p align="right">
+  <a href="#top"><img src="https://img.shields.io/badge/Back%20to%20top-%E2%86%91-3FB950" alt="Back to top" /></a>
+</p>

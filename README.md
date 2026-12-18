@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/header-light.svg">
-  <img width="100%" alt="Lucas de Oliveira Pimentel, junior Python back-end developer. BeyondPy, built solo: 561 lessons, 1,148 graded exercises, 4,000+ mutants the tests must reject, 16,000+ automated tests." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/header-dark.svg">
+  <img width="100%" alt="Lucas de Oliveira Pimentel, Python back-end developer. BeyondPy, built solo: 561 lessons, 1,148 graded exercises, 4,000+ mutants the tests must reject, 16,000+ automated tests." src="https://raw.githubusercontent.com/ilucasoliveira/ilucasoliveira/main/assets/header-dark.svg">
 </picture>
 
 I spent almost 5 years in data quality, where consistent data was the whole job. Now I build the systems that keep it consistent: FastAPI, PostgreSQL and Redis on the back end, React on the front. Below are my projects, each with how it's built and the decisions I'd defend in an interview.
